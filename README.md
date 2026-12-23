@@ -1,4 +1,4 @@
-﻿# TRANOVA: Smart Automated Waste Sorting System
+# TRANOVA: Smart Automated Waste Sorting System
 
 *Sort Smart. Recycle Better.*
 
